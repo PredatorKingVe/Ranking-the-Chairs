@@ -1,4 +1,4 @@
-This is my project 'Ranking The Chairs'. It is about ranking all the chairs that we have sat down on and ranking them on a scale of 1 to 10 on the basis of the comforatbility and its looks.
+This is my project 'Ranking The Chairs'. It is about ranking all the chairs that we have sat our butts down on and ranking them on a scale of 1 to 10 on the basis of the comforatbility and its looks.
 I wrote the title as 'Ranking The Chairs' in head and linked it to a CSS stylesheet in the head.
 In the body i made a h1 with the heading "Ranking The Chairs" with the font-family as Papyrus,fantasy and the font-size as 110px and the color as #FFFDD0 and made the text-align as center.
 I also wrote "Hi!!!im Nirvedh and we are going to be ranking the chairs we have all obviously sat on and rank them based on comfortability and look (if yall dont agree with my reviews then i dont care cuz its my website so imma put my own reviews here;) )." with the same font-family as Papyrus,fantasy and the color is azure with the text-align as center.
