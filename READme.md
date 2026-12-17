@@ -8,3 +8,4 @@ Then i made another heading as 'Best Chairs Ever' with the same font-family as P
 After this i made another <div> tag and made another <img> tag with 3 images of chairs that are just HEAVENLY and i wrote a feww things complimenting each chair with text-align as center.
 After i did the chair reviews, i wrote "If you are reading this then it must mean that you are at the end and u read all the reviews so" with same font-family and size as 35px text-align as center.
 I conclude the reviews and stuff with a "THANKS FOR READING :)" at the end with the exact same font-family as Papyrus,fantasy and made the font-size as 60px. I also made the text-align as center.
+Thanks for reading my READme!!! 
